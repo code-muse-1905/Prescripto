@@ -58,8 +58,7 @@ A full-stack web application designed to streamline the process of booking and m
   
 1. **Clone the repository**  
    ```bash  
-   git clone https://github.com/durgesh-5699/Doctor-Appointment-Booking-System.git  
-   cd Doctor-Appointment-Booking-System
+   git clone https://github.com/code-muse-1905/Prescripto.git
    
 2. **Backend Setup**
    ```bash 
